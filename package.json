@@ -1,0 +1,38 @@
+{
+  "name": "@magicwrx/admin-layout",
+  "version": "0.0.5",
+  "description": "Shared admin shell (sidebar + chrome) for ADMIN and SHARED hub demos",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "lucide-react": "^0.562.0"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/node": "^20.0.0",
+    "vitest": "^1.0.0",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "jsdom": "^22.0.0",
+    "lucide-react": "^0.562.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MagicWRX/shared.git",
+    "directory": "admin-layout"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
